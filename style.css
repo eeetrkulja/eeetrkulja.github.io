@@ -1,0 +1,210 @@
+body {
+  background: #141418;
+  color: #ffffff;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scena {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 1280px;
+  max-width: 100%;
+  border: 4px solid #D06CA8;
+  box-shadow: 0 20px 40px #00000088;
+  background: #000000;
+}
+
+.scena > * {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.pozadina {
+  width: 100%;
+  display: block;
+}
+
+.hud {
+  width: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.trzni-centar-link {
+  justify-self: center;
+  align-self: center;
+  width: 40%;
+}
+
+.trzni-centar-slika {
+  width: 100%;
+  display: block;
+}
+
+.trzni-centar-link:hover .trzni-centar-slika {
+  transform: scale(1.08);
+}
+
+/* Row of buttons in the top-left area */
+.hud-dugmici {
+  justify-self: start;
+  align-self: start;
+  margin-top: 5px;
+  margin-left: 200px;
+  display: flex;
+  gap: 15px;
+  position: relative;
+  z-index: 3;
+}
+
+.dugme {
+  background: #ff69b4;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 9px 18px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.dugme:hover {
+  background: #ffffff;
+  color: #ff69b4;
+}
+
+/* Character layer */
+.likovi {
+  align-self: end;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 110px 70px 110px;
+  pointer-events: none;
+}
+
+.npc-grupa {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.npc-link {
+  pointer-events: auto;
+  display: block;
+}
+
+.npc-link:hover .lik {
+  transform: scale(1.04);
+}
+
+.lik {
+  height: 260px;
+  width: auto;
+  display: block;
+}
+/* Floor arrows */
+.strelica-link {
+  align-self: end;
+  margin-bottom: 50px;
+  width: 90px;
+  position: relative;
+  z-index: 2;
+}
+
+.strelica-desno {
+  justify-self: end;
+  margin-right: 40px;
+}
+
+.strelica-levo {
+  justify-self: start;
+  margin-left: 40px;
+}
+
+.strelica-desno .strelica-slika {
+  transform: scaleX(-1);
+}
+
+.strelica-slika {
+  width: 100%;
+  display: block;
+}
+
+.strelica-link:hover .strelica-slika {
+  transform: scale(1.1);
+}
+
+.strelica-desno:hover .strelica-slika {
+  transform: scaleX(-1) scale(1.1);
+}
+
+/* Simple Arngren-style catalog */
+.katalog {
+  align-self: center;
+  justify-self: center;
+  width: 82%;
+  max-height: 460px;
+  overflow: auto;
+  display: flex;
+  background: #ffffff;
+  border: 3px solid #ff69b4;
+  color: #000000;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.katalog-indeks {
+  width: 130px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid #000000;
+  padding: 6px;
+  gap: 4px;
+}
+
+.katalog-indeks a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+.katalog-stvari {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 8px;
+  padding: 8px;
+}
+
+.stavka {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #000000;
+  border: 1px solid #999999;
+  padding: 4px;
+}
+
+.stavka img {
+  width: 100%;
+  height: 85px;
+  object-fit: cover;
+  display: block;
+}
+
+.stavka:hover {
+  border-color: #ff69b4;
+}
